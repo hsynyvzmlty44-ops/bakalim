@@ -7,5 +7,6 @@ test("gift unlocks exactly at 25 December 18:00 Türkiye time",()=>{
  assert.deepEqual(giftCountdown(GIFT_OPENS_AT),{ready:true,values:[0,0,0,0]});
  assert.deepEqual(giftCountdown(GIFT_OPENS_AT+1000),{ready:true,values:[0,0,0,0]});
  assert.deepEqual(giftCountdown(GIFT_OPENS_AT-90061000).values,[1,1,1,1]);
- assert.equal(HOLIDAY_LETTER,"");
+ assert.ok(HOLIDAY_LETTER.startsWith("Yavrum Onuncu ayımıza"));
+ assert.ok(HOLIDAY_LETTER.endsWith("iyi ki hayatımdasın."));
 });
