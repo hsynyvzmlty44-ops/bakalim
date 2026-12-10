@@ -1,3 +1,4 @@
+import { HolidayGift } from "@/components/holiday-gift";
 import { logout } from "@/app/dashboard/actions";
 import { LOCAL_SESSION_COOKIE, LOCAL_SESSION_VALUE } from "@/lib/local-auth";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
@@ -61,6 +62,7 @@ export default async function DashboardPage() {
           </div>
           <span className="hero-moon" aria-hidden="true">☾</span><span className="hero-star hero-star-one" aria-hidden="true">✦</span><span className="hero-star hero-star-two" aria-hidden="true">✧</span>
         </section>
+        <HolidayGift />
         <section className="memory-grid" id="memories">
           <MemoriesSection />
           <div className="memory-card plans-card"><p className="eyebrow">SIRADAKİ GÜZEL ŞEYLER</p><h2>Planlarımız</h2><p>Daha keşfedecek çok şey var.</p><CoupleTodoList useCloudSync={Boolean(user)} /></div>

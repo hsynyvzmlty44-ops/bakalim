@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./holiday.css";
+import { HolidayDecor } from "@/components/holiday-decor";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -50,6 +52,7 @@ export default function RootLayout({
         <div className="relative z-10 flex min-h-screen min-h-[100dvh] w-full flex-col items-stretch justify-start">
           {children}
         </div>
+        <HolidayDecor />
       </body>
     </html>
   );
